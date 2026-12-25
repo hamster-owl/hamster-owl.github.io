@@ -15,7 +15,6 @@ openx.com, 559912325, RESELLER, 6a698e2ec38604c6
 openx.com, 562174952, RESELLER, 6a698e2ec38604c6
 outbrain.com, 0073fa86cff719c752763d2c3ee52c8f00, RESELLER
 thebrave.io, 1234634, RESELLER, c25b2154543746ac
-liftoff.ai, 643f9f27309c84001478a1ef, DIRECT, c107d686becd2d77
 triplelift.com, 14594, RESELLER, 6c33edb13117fd86
 triplelift.com, 14716, RESELLER, 6c33edb13117fd86
 triplelift.com, 95054, RESELLER, 6c33edb13117fd86
@@ -1407,7 +1406,7 @@ thunder-monetize.com, 4588767099, RESELLER
 improvedigital.com, 2093, RESELLER
 freewheel.tv, 1585279, RESELLER
 sharethrough.com, Bc6D1WHS, RESELLER, d53b998a7bd4ecd2
-vungle.com,643f9f27309c84001478a1ef,DIRECT,c107d686becd2d77
+liftoff.ai, 643f9f27309c84001478a1ef, DIRECT, c107d686becd2d77
 33across.com,001Pg0000197KcKIAU,RESELLER,bbea06d9c4d2853c
 Contextweb.com,562852,RESELLER,89ff185a4c4e857c
 Media.net,8CU12AQ1Y,RESELLER
